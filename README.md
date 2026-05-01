@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Ferdian Bangkit Wijaya 👋
 
-<!--
-**ferdianwijayabangkit/ferdianwijayabangkit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Modern Lecturer** at **Universitas Sultan Ageng Tirtayasa (UNTIRTA)**, specializing in **Statistics** and **Data Science**. 
 
-Here are some ideas to get you started:
+## 🔭 About Me
+- 🎓 Alumnus of Statistics from IPB University (S1 & S2).
+- 🏫 Currently teaching at the Statistics Department, Faculty of Engineering, UNTIRTA.
+- 📊 Interests: Spatio-temporal models, Machine Learning, Time Series, Modelling and Web Scraping.
+- 💻 I develop automated tools and data extraction crawlers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📱 Connect with Me
+- [Google Scholar](https://scholar.google.com/citations?user=DvIcS5EAAAAJ)
+- [LinkedIn](https://www.linkedin.com/in/ferdian-bangkit-wijaya-354011105)
+- [Personal Website](https://sites.google.com/view/ferdianbangkitwijaya/)
+
+---
+*This profile is maintained by Ferdian Bangkit Wijaya.*
