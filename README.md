@@ -9,9 +9,12 @@ I am a **Modern Lecturer** at **Universitas Sultan Ageng Tirtayasa (UNTIRTA)**, 
 - 💻 I develop automated tools and data extraction crawlers.
 
 ## 📱 Connect with Me
+
+- [Youtube Channel](https://www.youtube.com/@ferdianbangkitwijaya)
+- [Personal Website](https://sites.google.com/view/ferdianbangkitwijaya/)
 - [Google Scholar](https://scholar.google.com/citations?user=DvIcS5EAAAAJ)
 - [LinkedIn](https://www.linkedin.com/in/ferdian-bangkit-wijaya-354011105)
-- [Personal Website](https://sites.google.com/view/ferdianbangkitwijaya/)
+
 
 ---
 *This profile is maintained by Ferdian Bangkit Wijaya.*
